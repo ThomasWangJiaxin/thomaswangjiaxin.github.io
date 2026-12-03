@@ -83,11 +83,11 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 </div>
 </div>
 
-- [Behind the scenes in metaverses: exploring undercover role cooperations with cryptocurrency transactions through an intellectual capital lens](https://doi.org/10.1108/JIC-03-2025-0068)[J]. **Jiaxin Wang**, Qian'ang Mao, Jiaqi Yan. **Journal of Intellectual Capital (ABS2, JCR Q1, ABS 2, ABDC B)**.
+- [Behind the scenes in metaverses: exploring undercover role cooperations with cryptocurrency transactions through an intellectual capital lens](https://doi.org/10.1108/JIC-03-2025-0068)[J]. **Jiaxin Wang**, Qian'ang Mao, Jiaqi Yan. **Journal of Intellectual Capital (JCR Q1, ABS2, ABDC B)**.
 
-- [Architectural Patterns for Blockchain-enabled Federated Learning: A Systematic Literature Review](https://doi.org/10.1016/j.jss.2025.112695)[J]. **Jiaxin Wang**, Dongying Shi, Shanshan Li, Jiaqi Yan, et al. **Journal of Systems and Software (ABS2, JCR Q1, CCF-B)**
+- [Architectural Patterns for Blockchain-enabled Federated Learning: A Systematic Literature Review](https://doi.org/10.1016/j.jss.2025.112695)[J]. **Jiaxin Wang**, Dongying Shi, Shanshan Li, Jiaqi Yan, et al. **Journal of Systems and Software (JCR Q1, CCF-B, ABS2, ABDC B)**
 
-- [AI for Web3 Ecosystems: A Socio-technical Conceptual Framework](https://doi.org/10.1016/j.ijinfomgt.2026.103118)[J]. Li Zhu, **Jiaxin Wang (Co-corresponding Author)**, Ya Liu, Qian'ang Mao, Jiaqi Yan. **International Journal of Information Management (ABS2, JCR Q1, 中科院一区Top)**
+- [AI for Web3 Ecosystems: A Socio-technical Conceptual Framework](https://doi.org/10.1016/j.ijinfomgt.2026.103118)[J]. Li Zhu, **Jiaxin Wang (Co-corresponding Author)**, Ya Liu, Qian'ang Mao, Jiaqi Yan. **International Journal of Information Management (JCR Q1, ABS2, ABDC A+, 中科院一区Top)**
 
 - [Smoke and mirrors: Uncovering hidden delegatees within crypto gambling ecosystems](https://scholarspace.manoa.hawaii.edu/items/f01d09b1-10f5-4e4f-b72c-431709ab9320)[C]. **Jiaxin Wang**, Qian'ang Mao, Hongliang Sun, Jiaqi Yan, Yani Shi. **Proceedings of the 58th Hawaii International Conference on System Sciences (HICSS-58, <strong><span style="color:#8B0000;">Best Paper Nomination</span></strong>)**.
 
@@ -115,36 +115,37 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - [区块链游戏生态的角色动态识别与演化分析——以Axie Infinity为例](https://www.jas.shu.edu.cn/CN/10.3969/j.issn.0255-8297.2024.04.007)[J]. 刘凯,**王佳鑫**,毛谦昂等. **应用科学学报 (CSCD)**,2024,42(04):642-658. [*Translation: Dynamic Role Identification and Evolutionary Analysis of Blockchain Game Ecosystems: A Case Study of Axie Infinity[J]. Kai Liu, **Jiaxin Wang**, Qian’ang Mao, et al. **Journal of Applied Sciences (CSCD)**,2024,42(04):642–658.*]
 
-- [开放科学背景下学术生产与开源实践的主题跨域关联研究][J]. 冉玉玲, 卢明欣, **王佳鑫**等. **文献与数据学报**,2027.
+<!--
+- [开放科学背景下学术生产与开源实践的主题跨域关联研究][J]. 冉玉玲, 卢明欣, **王佳鑫**等. **文献与数据学报**,2027. -->
 
 - [融合多维学术特征的引文推荐：一种基于异质图卷积网络的方法](https://www.xdqb.net/CN/10.3969/j.issn.1008-0821.2025.07.003)[J]. 柳亚,朱莉,毛谦昂,**王佳鑫**等. **现代情报 (CSSCI)**,2025,45(7):26-35. [*Translation: Citation Recommendation Integrating Multidimensional Academic Features: A Method Based on Heterogeneous Graph Convolutional Networks[J]. Ya Liu, Li Zhu, Qian’ang Mao, **Jiaxin Wang**, et al. **Journal of Modern Information (CSSCI)**,2025,45(7):26–35.*]
 
 
 # 📝 Working Papers 
 
-- Understanding Sociotechnical Divergence in Decentralized Platform Governance: A Comparative Analysis of Blockchain Splits. **Jiaxin Wang**. Under the 1st Review of **Technological Forecasting & Social Change (ABS 3, JCR Q1)**
+- Understanding Sociotechnical Divergence in Decentralized Platform Governance: A Comparative Analysis of Blockchain Splits. **Jiaxin Wang**. Under the 1st Review of **Technological Forecasting & Social Change (JCR Q1, ABS 3, ABDC A)**
 
-- Modeling Developer Diffusion in Open-Source Blockchain Ecosystems: A Flow-Augmented Competitive Bass Model. **Jiaxin Wang**, Zhengrui Jiang*, Jiaqi Yan. Under the 1st Review of **Information Systems Research (UTD-24, FT-50, ABS 4+)**
+- Modeling Developer Diffusion in Open-Source Blockchain Ecosystems: A Flow-Augmented Competitive Bass Model. **Jiaxin Wang**, Zhengrui Jiang*, Jiaqi Yan. Under the 1st Review of **Information Systems Research (UTD-24, FT-50, ABS 4+, ABDC A+)**
 
-- Governance Conflict in Blockchain Infrastructure: An Institutional Logics Perspective. **Jiaxin Wang**. Preparation for **Journal of the Association for Information Systems (ABS 4+, JCR Q1)**
+- Governance Conflict in Blockchain Infrastructure: An Institutional Logics Perspective. **Jiaxin Wang**. Preparation for **Journal of the Association for Information Systems (JCR Q1, ABS 4+, ABDC A+)**
 
-- Information Systems Innovation for Blockchain Governance. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of Strategic Information Systems (ABS 4, JCR Q1)**
+- Understanding the Dynamic Participation of Developers in Blockchain Open-source Software. **Jiaxin Wang**, Qian'ang Mao, Xiao Wu, Jiaqi Yan. Preparation for **Information Systems Journal (JCR Q1, ABS 4, ABDC A+)**
 
-- Usable Transparency in Decentralized Systems: An Ethical Framework of Visibility, Intelligibility, and Contestability. **Jiaxin Wang**. Under the 2nd Review of **International Journal of Ethics and Systems (JCR Q1)**
+- Information Systems Innovation for Blockchain Governance. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of Strategic Information Systems (JCR Q1, ABS 4, ABDC A+)**
 
-- Playing, Working, Speculating: Role Hybridity and Exploitation in Blockchain Games. **Jiaxin Wang**. Under the 2nd Review of **International Journal of Ethics and Systems (JCR Q1)**
+- Usable Transparency in Decentralized Systems: An Ethical Framework of Visibility, Intelligibility, and Contestability. **Jiaxin Wang**. Under the 2nd Review of **International Journal of Ethics and Systems (JCR Q1, ABDC C, 新锐二区Top)**
 
-- When Verifiability Is Not Verification: Misleading Assurance in Blockchain Gambling. **Jiaxin Wang**. Under the 1st Review of **Journal of Information, Communication and Ethics in Society (JCR Q1)**
+- Playing, Working, Speculating: Role Hybridity and Exploitation in Blockchain Games. **Jiaxin Wang**. Under the 2nd Review of **International Journal of Ethics and Systems (JCR Q1, ABDC C, 新锐二区Top)**
 
-- Mapping the Dark Side of Web3 Ecosystems: An Integrative Framework of Risks and Governance Responses. **Jiaxin Wang**. Submitted to **Electronic Markets (ABS2, JCR Q1)**
+- When Verifiability Is Not Verification: Misleading Assurance in Blockchain Gambling. **Jiaxin Wang**. Under the 1st Review of **Journal of Information, Communication and Ethics in Society (JCR Q1, ABDC B)**
+
+- Mapping the Dark Side of Web3 Ecosystems: An Integrative Framework of Risks and Governance Responses. **Jiaxin Wang**. Submitted to **Electronic Markets (JCR Q1, ABS2, ABDC A, 新锐二区Top)**
 
 - Speculative Relational Commodification: Tokenized Access and the Ethics of SocialFi. **Jiaxin Wang**. Submitted to **Journal of Social Philosophy (JCR Q3)**
 
-- SoK: Web3 Regulatory Technology for Cryptocurrency VASP AML/CFT Compliance. Qian’ang Mao, Jiaxin Wang, Ya Liu, Li Zhu, Jiaman Chen, Jiaqi Yan. Under the 3rd Review of **Blockchain: Research and Applications (CCF-B, JCR Q1)**
+- SoK: Web3 Regulatory Technology for Cryptocurrency VASP AML/CFT Compliance. Qian’ang Mao, Jiaxin Wang, Ya Liu, Li Zhu, Jiaman Chen, Jiaqi Yan. Under the 3rd Review of **Blockchain: Research and Applications (JCR Q1, CCF-B)**
 
 <!-- Assessing Decentralization in Blockchain-Based Governance: An Analytical Framework and Multi-Case Study. **Jiaxin Wang**. Preparing for **Information Systems Management (ABS 2, JCR Q2)** -->
-
-<!-- Understanding the Motivations and Roles of Developers in Blockchain Open-source Software. **Jiaxin Wang**.-->
 
 <!-- Boundary-spanning Identities in Blockchain Innovation Domains. **Jiaxin Wang**. Writing for Research Policy-->
 
