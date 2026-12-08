@@ -185,9 +185,11 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 - 基于多阶段启发式的区块链地址实体识别方法及设备[P] (已授权2026-03-31, 授权号: CN121542784B). 颜嘉麒;**王佳鑫**;毛谦昂;柳亚;朱莉;张祎. 
 [*Translation: Method and Device for Blockchain Address Entity Recognition Based on Multi-Stage Heuristics. Jiaqi Yan, **Jiaxin Wang**, Qian’ang Mao, Ya Liu, Li Zhu, Yi Zhang. China Patent No. CN121542784B. Published. March 31, 2026*]
 
-- 基于用户使用意图感知的推荐方法和电子设备[P] (已授权2025-09-09, 授权号: CN120492740B). 颜嘉麒;柳亚;朱莉;**王佳鑫**;毛谦昂;胡广伟. [*Translation: Recommendation Method and Electronic Device Based on User Usage Intention Perception. Jiaqi Yan, Ya Liu, Li Zhu, **Jiaxin Wang**, Qian’ang Mao, Guangwei Hu. China Patent No. CN120492740B. Published September 9, 2025.*]
+- 一种面向内容治理的隐蔽网络隐语识别与语义关系分析[P] (授权公告日及授权号待核实). 颜嘉麒;毛谦昂;彭宇琪;王佳鑫;柳亚;朱莉. [*Translation: Coded Language Identification and Semantic Relationship Analysis in Covert Networks for Content Governance. Jiaqi Yan, Qian’ang Mao, Yuqi Peng, **Jiaxin Wang**, Ya Liu, Li Zhu. China Patent No. [to be confirmed]. Published. [Date to be confirmed]*]
 
-- 基于超图的引文推荐方法及电子设备[P] (已授权2025-09-26, 授权号: CN120524006A). 颜嘉麒;柳亚;朱莉;**王佳鑫**;毛谦昂;胡广伟. [*Translation: Citation Recommendation Method and Electronic Device Based on Hypergraph. Jiaqi Yan, Ya Liu, Li Zhu, **Jiaxin Wang**, Qian’ang Mao, Guangwei Hu. China Patent No. CN120524006A. Published September 26, 2025.*]
+- 基于用户使用意图感知的推荐方法和电子设备[P] (已授权2025-09-09, 授权号: CN120492740B). 颜嘉麒;柳亚;朱莉;**王佳鑫**;毛谦昂;胡广伟. [*Translation: Recommendation Method and Electronic Device Based on User Usage Intention Perception. Jiaqi Yan, Ya Liu, Li Zhu, **Jiaxin Wang**, Qian’ang Mao, Guangwei Hu. China Patent No. CN120492740B. Published. September 9, 2025.*]
+
+- 基于超图的引文推荐方法及电子设备[P] (已授权2025-09-26, 授权号: CN120524006A). 颜嘉麒;柳亚;朱莉;**王佳鑫**;毛谦昂;胡广伟. [*Translation: Citation Recommendation Method and Electronic Device Based on Hypergraph. Jiaqi Yan, Ya Liu, Li Zhu, **Jiaxin Wang**, Qian’ang Mao, Guangwei Hu. China Patent No. CN120524006A. Published. September 26, 2025.*]
 
 - 基于流程挖掘的黑灰产交易分析方法和电子设备[P] (申请号: 2025115958134). 颜嘉麒;张祎;王玺罡;**王佳鑫**,蔡都. 2025-11-10. [*Translation: Process-Mining-Based Analysis Method and Electronic Device for Black and Gray Market Transactions. Jiaqi Yan, Yi Zhang, Xigang Wang, **Jiaxin Wang**, Du Cai.*]
 
