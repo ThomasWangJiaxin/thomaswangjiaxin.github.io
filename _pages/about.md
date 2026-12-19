@@ -131,7 +131,7 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - Understanding the Dynamics of Developer Motivation and Contribution in Open Source Software: Evidence from Blockchain Projects. **Jiaxin Wang**, Qian'ang Mao, Xiao Wu, Jiaqi Yan. Preparation for **Journal of Management Information Systems (FT-50, ABS 4, ABDC A+)**
 
-- Governance Conflict in Blockchain Infrastructure: An Institutional Logics Perspective. **Jiaxin Wang**. Preparation for **Journal of the Association for Information Systems (JCR Q1, ABS 4+, ABDC A+)**
+- Governance Conflict in Blockchain Infrastructure: An Institutional Logics Perspective. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of the Association for Information Systems (JCR Q1, ABS 4+, ABDC A+)**
 
 - Understanding the Dynamic Participation of Developers in Blockchain Open-source Software. **Jiaxin Wang**, Qian'ang Mao, Xiao Wu, Jiaqi Yan. Preparation for **Information Systems Journal (JCR Q1, ABS 4, ABDC A+)**
 
