@@ -123,7 +123,7 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 # 📝 Working Papers 
 
-- Understanding Sociotechnical Divergence in Decentralized Platform Governance: A Comparative Analysis of Blockchain Splits. **Jiaxin Wang**. Under the 1st Review of **Technological Forecasting & Social Change (JCR Q1, ABS 3, ABDC A)**
+- Understanding Sociotechnical Divergence in Decentralized Platform Governance: A Comparative Analysis of Blockchain Splits. **Jiaxin Wang**. Under the 1st Review of **Technological Forecasting & Social Change (JCR Q1, ABS 3, ABDC A, 中科院一区Top)**
 
 - Modeling Developer Diffusion in Open-Source Blockchain Ecosystems: A Flow-Augmented Competitive Bass Model. **Jiaxin Wang**, Zhengrui Jiang*, Jiaqi Yan. Under the 1st Review of **Information Systems Research (UTD-24, FT-50, ABS 4+, ABDC A+)**
 
@@ -145,7 +145,7 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - Speculative Relational Commodification: Tokenized Access and the Ethics of SocialFi. **Jiaxin Wang**. Submitted to **Journal of Social Philosophy (JCR Q3)**
 
-- SoK: Web3 Regulatory Technology for Cryptocurrency VASP AML/CFT Compliance. Qian’ang Mao, Jiaxin Wang, Ya Liu, Li Zhu, Jiaman Chen, Jiaqi Yan. Under the 3rd Review of **Blockchain: Research and Applications (JCR Q1, CCF-B)**
+- SoK: Web3 Regulatory Technology for Cryptocurrency VASP AML/CFT Compliance. Qian’ang Mao, Jiaxin Wang, Ya Liu, Li Zhu, Jiaman Chen, Jiaqi Yan. Under the 3rd Review of **Blockchain: Research and Applications (JCR Q1, CCF-B, 中科院二区)**
 
 <!-- Assessing Decentralization in Blockchain-Based Governance: An Analytical Framework and Multi-Case Study. **Jiaxin Wang**. Preparing for **Information Systems Management (ABS 2, JCR Q2)** -->
 
