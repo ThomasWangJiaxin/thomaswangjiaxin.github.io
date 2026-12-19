@@ -67,7 +67,7 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">WWW'25</div><img src='images/WWW2025.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Gamblers or Delegatees: Identifying Hidden Participant Roles in Crypto Casinos](https://dl.acm.org/doi/abs/10.1145/3696410.3714689) 
+[Gamblers or Delegatees: Identifying Hidden Participant Roles in Crypto Casinos](https://dl.acm.org/doi/abs/10.1145/3696410.3714689)[C]
 
 **Jiaxin Wang**, Qian'ang Mao, Hongliang Sun, Jiaqi Yan
 
@@ -102,6 +102,8 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 - [Detecting Collusion in Play-to-Earn Games: A Case Study of Axie Infinity](https://doi.org/10.1007/978-981-92-0291-1_13)[C]. Qian’ang Mao, **Jiaxin Wang**, Cong Ma, Yufei Chen, Jiaqi Yan. Computer Supported Cooperative Work and Social Computing (ChineseCSCW 2025). Communications in Computer and Information Science, vol 2910. Springer, Singapore, 187–201.
 
 - [Unravelling Stablecoin-Favored Ecosystem: Extracting, Exploring On-Chain Data from TRON Blockchain](https://doi.org/10.1007/978-981-97-9412-6_21)[C]. Qian’ang Mao, **Jiaxin Wang**, Zhiqi Feng, Jiaqi Yan. **Blockchain and Web3.0 Technology Innovation and Application (BWTAC 2024)**. Communications in Computer and Information Science, vol 2277. Springer, Singapore.
+
+- [Counterfactual-Calibrated Custody Trace Detection for Collusion in Play-to-Earn Economies](https://doi.org/10.1007/978-981-92-7537-3_19)[C]. Qian’ang Mao, Y Liu, **Jiaxin Wang**, C Ma, Y Chen, Jiaqi Yan. **Blockchain and Web3 Technology Innovation and Application Exchange (BWTAC 2026)**. Communications in Computer and Information Science, vol 3254. Springer, Singapore.
 
 <!-- [Research on UAV Image Recognition Based on Convolutional Neural Network](https://doi.org/10.1109/ICAICA50127.2020.9182686)[C]. Junfei Chen, Kunyi Lu, **Jiaxin Wang**. **2020 IEEE International Conference on Artificial Intelligence and Computer Applications (ICAICA)**, Dalian, China, 2020, pp. 819-823 -->
 
