@@ -133,8 +133,6 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - Governance Conflict in Blockchain Infrastructure: An Institutional Logics Perspective. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of the Association for Information Systems (JCR Q1, ABS 4+, ABDC A+)**
 
-- Understanding the Dynamic Participation of Developers in Blockchain Open-source Software. **Jiaxin Wang**, Qian'ang Mao, Xiao Wu, Jiaqi Yan. Preparation for **Information Systems Journal (JCR Q1, ABS 4, ABDC A+)**
-
 - Information Systems Innovation for Blockchain Governance. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of Strategic Information Systems (JCR Q1, ABS 4, ABDC A+)**
 
 - Usable Transparency in Decentralized Systems: An Ethical Framework of Visibility, Intelligibility, and Contestability. **Jiaxin Wang**. Under the 2nd Review of **International Journal of Ethics and Systems (JCR Q1, ABDC C, 新锐二区Top)**
