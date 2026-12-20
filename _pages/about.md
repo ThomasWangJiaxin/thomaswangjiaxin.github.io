@@ -89,6 +89,8 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - [AI for Web3 Ecosystems: A Socio-technical Conceptual Framework](https://doi.org/10.1016/j.ijinfomgt.2026.103118)[J]. Li Zhu, **Jiaxin Wang (Co-corresponding Author)**, Ya Liu, Qian'ang Mao, Jiaqi Yan. **International Journal of Information Management (JCR Q1, ABS2, ABDC A+, 中科院一区Top)**
 
+- Usable Transparency in Decentralized Systems: An Ethical Framework of Visibility, Intelligibility, and Contestability[J]. **Jiaxin Wang (Corresponding Author)**. **International Journal of Ethics and Systems (JCR Q1, ABDC C, 新锐二区Top)**
+
 - [Smoke and mirrors: Uncovering hidden delegatees within crypto gambling ecosystems](https://scholarspace.manoa.hawaii.edu/items/f01d09b1-10f5-4e4f-b72c-431709ab9320)[C]. **Jiaxin Wang**, Qian'ang Mao, Hongliang Sun, Jiaqi Yan, Yani Shi. **Proceedings of the 58th Hawaii International Conference on System Sciences (HICSS-58, <strong><span style="color:#8B0000;">Best Paper Nomination</span></strong>)**.
 
 - [Identifying Crypto Addresses with Gambling Behaviors: A Graph Neural Network Approach](https://aisel.aisnet.org/pacis2023/210/)[C]. **Jiaxin Wang**, Qian'ang Mao, Jiaqi Yan et al. **Proceedings of Pacific Asia Conference on Information Systems (PACIS 2023)**, Nanchang, China.
@@ -134,8 +136,6 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 - Governance Conflict in Blockchain Infrastructure: An Institutional Logics Perspective. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of the Association for Information Systems (JCR Q1, ABS 4+, ABDC A+)**
 
 - Information Systems Innovation for Blockchain Governance. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of Strategic Information Systems (JCR Q1, ABS 4, ABDC A+)**
-
-- Usable Transparency in Decentralized Systems: An Ethical Framework of Visibility, Intelligibility, and Contestability. **Jiaxin Wang**. Under the 2nd Review of **International Journal of Ethics and Systems (JCR Q1, ABDC C, 新锐二区Top)**
 
 - Playing, Working, Speculating: Role Hybridity and Exploitation in Blockchain Games. **Jiaxin Wang**. Under the 2nd Review of **International Journal of Ethics and Systems (JCR Q1, ABDC C, 新锐二区Top)**
 
