@@ -141,7 +141,7 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - When Verifiability Is Not Verification: Misleading Assurance in Blockchain Gambling. **Jiaxin Wang**. Under the 1st Review of **Journal of Information, Communication and Ethics in Society (JCR Q1, ABDC B)**
 
-- Mapping the Dark Side of Web3 Ecosystems: An Integrative Framework of Risks and Governance Responses. **Jiaxin Wang**. Submitted to **Electronic Markets (JCR Q1, ABS2, ABDC A, 新锐二区Top)**
+- Mapping the Dark Side of Web3 Ecosystems: An Integrative Framework of Risks and Governance Responses. **Jiaxin Wang**. Submitted to **Electronic Markets (JCR Q1, ABS2, ABDC A)**
 
 - Speculative Relational Commodification: Tokenized Access and the Ethics of SocialFi. **Jiaxin Wang**. Submitted to **Journal of Social Philosophy (JCR Q3)**
 
