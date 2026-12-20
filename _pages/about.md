@@ -69,7 +69,7 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 [Gamblers or Delegatees: Identifying Hidden Participant Roles in Crypto Casinos](https://dl.acm.org/doi/abs/10.1145/3696410.3714689)[C]
 
-**Jiaxin Wang**, Qian'ang Mao, Hongliang Sun, Jiaqi Yan
+**Jiaxin Wang**, Qian'ang Mao, Hongliang Sun, et al.
 
 **[Proceedings of The Web Conference'25 (WWW'25, CCF-A)]**
 
@@ -85,13 +85,13 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - [Behind the scenes in metaverses: exploring undercover role cooperations with cryptocurrency transactions through an intellectual capital lens](https://doi.org/10.1108/JIC-03-2025-0068)[J]. **Jiaxin Wang**, Qian'ang Mao, Jiaqi Yan. **Journal of Intellectual Capital (JCR Q1, ABS2, ABDC B)**.
 
-- [Architectural Patterns for Blockchain-enabled Federated Learning: A Systematic Literature Review](https://doi.org/10.1016/j.jss.2025.112695)[J]. **Jiaxin Wang**, Dongying Shi, Shanshan Li, Jiaqi Yan, et al. **Journal of Systems and Software (JCR Q1, CCF-B, ABS2, ABDC B)**
+- [Architectural Patterns for Blockchain-enabled Federated Learning: A Systematic Literature Review](https://doi.org/10.1016/j.jss.2025.112695)[J]. **Jiaxin Wang**, Dongying Shi, Shanshan Li, et al. **Journal of Systems and Software (JCR Q1, CCF-B, ABS2, ABDC B)**
 
-- [AI for Web3 Ecosystems: A Socio-technical Conceptual Framework](https://doi.org/10.1016/j.ijinfomgt.2026.103118)[J]. Li Zhu, **Jiaxin Wang (Co-corresponding Author)**, Ya Liu, Qian'ang Mao, Jiaqi Yan. **International Journal of Information Management (JCR Q1, ABS2, ABDC A+, 中科院一区Top)**
+- [AI for Web3 Ecosystems: A Socio-technical Conceptual Framework](https://doi.org/10.1016/j.ijinfomgt.2026.103118)[J]. Li Zhu, **Jiaxin Wang (Co-corresponding Author)**, Ya Liu, et al. **International Journal of Information Management (JCR Q1, ABS2, ABDC A+, 中科院一区Top)**
 
 - Usable Transparency in Decentralized Systems: An Ethical Framework of Visibility, Intelligibility, and Contestability[J]. **Jiaxin Wang (Corresponding Author)**. **International Journal of Ethics and Systems (JCR Q1, ABDC C, 新锐二区Top)**
 
-- [Smoke and mirrors: Uncovering hidden delegatees within crypto gambling ecosystems](https://scholarspace.manoa.hawaii.edu/items/f01d09b1-10f5-4e4f-b72c-431709ab9320)[C]. **Jiaxin Wang**, Qian'ang Mao, Hongliang Sun, Jiaqi Yan, Yani Shi. **Proceedings of the 58th Hawaii International Conference on System Sciences (HICSS-58, <strong><span style="color:#8B0000;">Best Paper Nomination</span></strong>)**.
+- [Smoke and mirrors: Uncovering hidden delegatees within crypto gambling ecosystems](https://scholarspace.manoa.hawaii.edu/items/f01d09b1-10f5-4e4f-b72c-431709ab9320)[C]. **Jiaxin Wang**, Qian'ang Mao, Hongliang Sun, et al. **Proceedings of the 58th Hawaii International Conference on System Sciences (HICSS-58, <strong><span style="color:#8B0000;">Best Paper Nomination</span></strong>)**.
 
 - [Identifying Crypto Addresses with Gambling Behaviors: A Graph Neural Network Approach](https://aisel.aisnet.org/pacis2023/210/)[C]. **Jiaxin Wang**, Qian'ang Mao, Jiaqi Yan et al. **Proceedings of Pacific Asia Conference on Information Systems (PACIS 2023)**, Nanchang, China.
 
@@ -99,13 +99,13 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - [Quantifying the Hydra Effect: Measuring the Resilience of Darknet-Market Cryptocurrency Network through Role-Invariant Graph Learning](https://aisel.aisnet.org/icis2026/fintech/fintech/1/)[C]. Qian'ang Mao, **Jiaxin Wang**, Jiaqi Yan. **Proceedings of the International Conference on Information Systems (ICIS 2026)**.
 
-- [Targeting the Achilles’ Heel: A GNN Framework for Dismantling Cryptocurrency War-Financing Networks](https://aisel.aisnet.org/icis2024/blockchain/blockchain/6/)[C]. Qian'ang Mao, **Jiaxin Wang**, Jiaqi Yan et al. **Proceedings of the International Conference on Information Systems (ICIS 2024, <strong><span style="color:#8B0000;">Best Paper Nomination & Best Paper in Track</span></strong>)**.
+- [Targeting the Achilles’ Heel: A GNN Framework for Dismantling Cryptocurrency War-Financing Networks](https://aisel.aisnet.org/icis2024/blockchain/blockchain/6/)[C]. Qian'ang Mao, **Jiaxin Wang**, Jiaqi Yan, et al. **Proceedings of the International Conference on Information Systems (ICIS 2024, <strong><span style="color:#8B0000;">Best Paper Nomination & Best Paper in Track</span></strong>)**.
 
-- [Detecting Collusion in Play-to-Earn Games: A Case Study of Axie Infinity](https://doi.org/10.1007/978-981-92-0291-1_13)[C]. Qian’ang Mao, **Jiaxin Wang**, Cong Ma, Yufei Chen, Jiaqi Yan. Computer Supported Cooperative Work and Social Computing (ChineseCSCW 2025). Communications in Computer and Information Science, vol 2910. Springer, Singapore, 187–201.
+- [Detecting Collusion in Play-to-Earn Games: A Case Study of Axie Infinity](https://doi.org/10.1007/978-981-92-0291-1_13)[C]. Qian’ang Mao, **Jiaxin Wang**, Cong Ma, et al. Computer Supported Cooperative Work and Social Computing (ChineseCSCW 2025). Communications in Computer and Information Science, vol 2910. Springer, Singapore, 187–201.
 
-- [Unravelling Stablecoin-Favored Ecosystem: Extracting, Exploring On-Chain Data from TRON Blockchain](https://doi.org/10.1007/978-981-97-9412-6_21)[C]. Qian’ang Mao, **Jiaxin Wang**, Zhiqi Feng, Jiaqi Yan. **Blockchain and Web3.0 Technology Innovation and Application (BWTAC 2024)**. Communications in Computer and Information Science, vol 2277. Springer, Singapore.
+- [Unravelling Stablecoin-Favored Ecosystem: Extracting, Exploring On-Chain Data from TRON Blockchain](https://doi.org/10.1007/978-981-97-9412-6_21)[C]. Qian’ang Mao, **Jiaxin Wang**, Zhiqi Feng, et al. **Blockchain and Web3.0 Technology Innovation and Application (BWTAC 2024)**. Communications in Computer and Information Science, vol 2277. Springer, Singapore.
 
-- [Counterfactual-Calibrated Custody Trace Detection for Collusion in Play-to-Earn Economies](https://doi.org/10.1007/978-981-92-7537-3_19)[C]. Qian’ang Mao, Y Liu, **Jiaxin Wang**, C Ma, Y Chen, Jiaqi Yan. **Blockchain and Web3 Technology Innovation and Application Exchange (BWTAC 2026)**. Communications in Computer and Information Science, vol 3254. Springer, Singapore.
+- [Counterfactual-Calibrated Custody Trace Detection for Collusion in Play-to-Earn Economies](https://doi.org/10.1007/978-981-92-7537-3_19)[C]. Qian’ang Mao, Y Liu, **Jiaxin Wang**, et al. **Blockchain and Web3 Technology Innovation and Application Exchange (BWTAC 2026)**. Communications in Computer and Information Science, vol 3254. Springer, Singapore.
 
 <!-- [Research on UAV Image Recognition Based on Convolutional Neural Network](https://doi.org/10.1109/ICAICA50127.2020.9182686)[C]. Junfei Chen, Kunyi Lu, **Jiaxin Wang**. **2020 IEEE International Conference on Artificial Intelligence and Computer Applications (ICAICA)**, Dalian, China, 2020, pp. 819-823 -->
 
@@ -131,7 +131,7 @@ My research mainly focuses on the fields of **Information Systems (IS), Software
 
 - Modeling Developer Diffusion in Open-Source Blockchain Ecosystems: A Flow-Augmented Competitive Bass Model. **Jiaxin Wang**, Zhengrui Jiang*, Jiaqi Yan. Under the 1st Review of **Information Systems Research (UTD-24, FT-50, ABS 4+, ABDC A+)**
 
-- Understanding the Dynamics of Developer Motivation and Contribution in Open Source Software: Evidence from Blockchain Projects. **Jiaxin Wang**, Qian'ang Mao, Xiao Wu, Jiaqi Yan. Preparation for **Journal of Management Information Systems (FT-50, ABS 4, ABDC A+)**
+- Understanding the Dynamics of Developer Motivation and Contribution in Open Source Software: Evidence from Blockchain Projects. **Jiaxin Wang**, Qian'ang Mao, Xiao Wu, et al. Preparation for **Journal of Management Information Systems (FT-50, ABS 4, ABDC A+)**
 
 - Governance Conflict in Blockchain Infrastructure: An Institutional Logics Perspective. **Jiaxin Wang**, Yifan Li. Preparation for **Journal of the Association for Information Systems (JCR Q1, ABS 4+, ABDC A+)**
 
